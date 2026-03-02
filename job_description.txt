@@ -1,0 +1,16 @@
+We are looking for a Python Developer with experience in:
+- Python
+- Machine Learning
+- NLP
+- SQL
+- Data Analysis
+- Git
+- REST APIs
+- Cloud (AWS or GCP)
+
+Responsibilities:
+- Build ML models
+- Work with large datasets
+- Deploy APIs
+- Collaborate with cross-functional teams
+
